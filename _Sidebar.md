@@ -1,1 +1,2 @@
 [Home](Home)
+[Squads](Squads)
